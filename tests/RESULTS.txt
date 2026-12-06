@@ -1,0 +1,1 @@
+Final notice-bearing candidate: fpi-device, fpi-ssm, fpi-assembling; 3 passed, 0 failed, 0 skipped, 0 timeouts. Isolated run, no physical USB.

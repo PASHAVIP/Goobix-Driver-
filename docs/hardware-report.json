@@ -1,0 +1,50 @@
+{
+  "date": "2026-12-01",
+  "usb_id": "27c6:5110",
+  "os": "Zorin OS 18",
+  "runtime_sha256": "61443c76a6017d6a8a5989ff3d47128cec633a65258c23a3d67f0f81b88e6e1d",
+  "source_revision": "8c3674092ed29bfc6bf0fcf73b24fd821393508c",
+  "total": {
+    "matches": 50,
+    "nonmatches": 10,
+    "other": 0
+  },
+  "success_percent": 83.33333333333333,
+  "natural_success_percent": 80.0,
+  "limitations": [
+    "one enrolled finger, one participant, one device",
+    "full elapsed time includes user response",
+    "no independent security audit or false accept estimate",
+    "no raw biometric data or templates collected for this report"
+  ],
+  "series": [
+    {
+      "mode": "baseline",
+      "counts": {
+        "matches": 18,
+        "nonmatches": 2,
+        "other": 0
+      },
+      "median_full_ms": null
+    },
+    {
+      "mode": "natural",
+      "counts": {
+        "matches": 17,
+        "nonmatches": 3,
+        "other": 0
+      },
+      "median_full_ms": 2163.0
+    },
+    {
+      "mode": "natural",
+      "counts": {
+        "matches": 15,
+        "nonmatches": 5,
+        "other": 0
+      },
+      "median_full_ms": 2588.0
+    }
+  ],
+  "technical_status": "No technical errors in recorded series; service active with zero automatic restarts at check."
+}

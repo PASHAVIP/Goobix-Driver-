@@ -1,0 +1,75 @@
+--- a/libfprint/drivers/goodixtls/goodix.c
++++ b/libfprint/drivers/goodixtls/goodix.c
+@@ -1,3 +1,12 @@
++/*
++ * Goobix Driver — project maintainer: PS Tehnik
++ * Developed collaboratively by PS Tehnik and ChatGPT.
++ * AI assistance does not replace human review or independent security audit.
++ * Original upstream authorship and licenses are retained.
++ * Goobix local modifications: recorded in release candidate 2026-12-01.
++ * Earlier change dates and individual attribution remain to be confirmed.
++ */
++
+ /*
+  * Goodix Tls driver for libfprint
+  *
+--- a/libfprint/drivers/goodixtls/goodix.h
++++ b/libfprint/drivers/goodixtls/goodix.h
+@@ -1,3 +1,12 @@
++/*
++ * Goobix Driver — project maintainer: PS Tehnik
++ * Developed collaboratively by PS Tehnik and ChatGPT.
++ * AI assistance does not replace human review or independent security audit.
++ * Original upstream authorship and licenses are retained.
++ * Goobix local modifications: recorded in release candidate 2026-12-01.
++ * Earlier change dates and individual attribution remain to be confirmed.
++ */
++
+ /*
+  * Goodix Tls driver for libfprint
+  *
+--- a/libfprint/drivers/goodixtls/goodix5xx.c
++++ b/libfprint/drivers/goodixtls/goodix5xx.c
+@@ -1,3 +1,12 @@
++/*
++ * Goobix Driver — project maintainer: PS Tehnik
++ * Developed collaboratively by PS Tehnik and ChatGPT.
++ * AI assistance does not replace human review or independent security audit.
++ * Original upstream authorship and licenses are retained.
++ * Goobix local modifications: recorded in release candidate 2026-12-01.
++ * Earlier change dates and individual attribution remain to be confirmed.
++ */
++
+ /*
+  * Goodix Tls driver for libfprint
+  *
+--- a/libfprint/drivers/goodixtls/sigfm.c
++++ b/libfprint/drivers/goodixtls/sigfm.c
+@@ -1,3 +1,12 @@
++/*
++ * Goobix Driver — project maintainer: PS Tehnik
++ * Developed collaboratively by PS Tehnik and ChatGPT.
++ * AI assistance does not replace human review or independent security audit.
++ * Original upstream authorship and licenses are retained.
++ * Goobix local modifications: recorded in release candidate 2026-12-01.
++ * Earlier change dates and individual attribution remain to be confirmed.
++ */
++
+ /*
+  * SIGFM algorithm for libfprint — pure-C ORB replacement
+  *
+--- a/libfprint/drivers/goodixtls/sigfm.h
++++ b/libfprint/drivers/goodixtls/sigfm.h
+@@ -1,3 +1,12 @@
++/*
++ * Goobix Driver — project maintainer: PS Tehnik
++ * Developed collaboratively by PS Tehnik and ChatGPT.
++ * AI assistance does not replace human review or independent security audit.
++ * Original upstream authorship and licenses are retained.
++ * Goobix local modifications: recorded in release candidate 2026-12-01.
++ * Earlier change dates and individual attribution remain to be confirmed.
++ */
++
+ /*
+  * SIGFM algorithm for libfprint
+  *

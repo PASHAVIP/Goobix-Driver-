@@ -1,0 +1,8 @@
+/build/
+/upstream/
+*.so
+*.so.*
+*.pcap
+*.pcapng
+*.log
+__pycache__/
